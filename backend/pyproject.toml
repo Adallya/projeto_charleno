@@ -1,0 +1,10 @@
+[project]
+name = "recados-backend"
+version = "0.1.0"
+description = "Backend for Recados App"
+dependencies = [
+    "fastapi",
+    "uvicorn",
+    "sqlmodel",
+    "psycopg2-binary",
+]
